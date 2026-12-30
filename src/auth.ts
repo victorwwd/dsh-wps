@@ -18,7 +18,7 @@
  */
 
 import { randomUUID } from 'node:crypto'
-import { execSync } from 'node:child_process'
+import { execSync, execFileSync } from 'node:child_process'
 import {
   WpsStore,
   AUTH_GUIDE_URL,
@@ -47,11 +47,13 @@ export function openBrowser(url: string): void {
   const platform = process.platform
   let command: string
   let args: string[]
+  if (platform === 'win32') {
+    // cmd start goes through the default-browser association; rundll32
+    // url.dll,FileProtocolHandler is silently ignored on some Windows setups.
+    execFileSync('cmd', ['/c', 'start', '', url], { stdio: 'ignore' })
+    return
+  }
   switch (platform) {
-    case 'win32':
-      command = 'rundll32'
-      args = ['url.dll,FileProtocolHandler', url]
-      break
     case 'darwin':
       command = 'open'
       args = [url]
