@@ -52,7 +52,7 @@
     "bundle": "tsdown",
     "watch": "tsdown --watch",
     "typecheck": "tsc --noEmit",
-    "test": "node test/smoke.mjs && node test/apply.mjs && node test/compat.mjs"
+    "test": "node test/smoke.mjs && node test/apply.mjs && node test/compat.mjs && node test/auth.mjs && node test/routes.mjs && node test/store.mjs"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.3.1-alpha.1",
