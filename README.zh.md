@@ -4,6 +4,10 @@
 
 > DeepSeek Harness（DSH）WPS / 金山文档云文档能力集成插件。
 > 装上后，你可以在 DSH 对话里用自然语言操作 **WPS 云文档**：列目录、搜索、读取、创建、上传/下载云文档，以及文字/表格/演示/PDF 的内容读写。
+>
+> Fork 自 [zhengjy01/dsh-wps](https://github.com/zhengjy01/dsh-wps)（MIT），由
+> [victorwwd/dsh-wps](https://github.com/victorwwd/dsh-wps) 维护。本 fork 面向
+> **DSH 0.4.1-alpha.1** 及以上版本，适配说明见 CHANGELOG。
 
 ## 它做什么
 
@@ -15,9 +19,9 @@
 ## 安装（npm）
 
 ```bash
-dsh plugin --profile web add dsh-wps
-# 或从 Git：
-# dsh plugin --profile web add github.com/zhengjy01/dsh-wps
+dsh plugin --profile web add github.com/victorwwd/dsh-wps
+# 本地开发（link）：
+# dsh plugin --profile desktop add link:D:/Github/dsh-plugins/dsh-wps
 ```
 
 重启后触发授权：浏览器会打开 WPS 登录页，用**个人 WPS 账号**登录授权（企业账号会被拒绝）。之后即可直接说「列一下我的 WPS 云文档根目录」。

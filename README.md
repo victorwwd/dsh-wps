@@ -4,6 +4,10 @@
 
 WPS / 金山文档 (WPS Cloud Docs) integration for DeepSeek Harness (DSH).
 
+> Forked from [zhengjy01/dsh-wps](https://github.com/zhengjy01/dsh-wps) (MIT), maintained at
+> [victorwwd/dsh-wps](https://github.com/victorwwd/dsh-wps). This fork targets
+> **DSH 0.4.1-alpha.1** and above; see CHANGELOG for the adaptation notes.
+
 Talk to your **WPS cloud drive** in the DSH conversation: list / search / read / create /
 upload-download cloud documents, and read / write their text / spreadsheet /
 presentation / PDF content. It connects to the **official Kingsoft SkillHub MCP**
@@ -19,9 +23,9 @@ presentation / PDF content. It connects to the **official Kingsoft SkillHub MCP*
 ## Install (from npm)
 
 ```bash
-dsh plugin --profile web add dsh-wps
-# or from Git:
-# dsh plugin --profile web add github.com/zhengjy01/dsh-wps
+dsh plugin --profile web add github.com/victorwwd/dsh-wps
+# local development (link):
+# dsh plugin --profile desktop add link:D:/Github/dsh-plugins/dsh-wps
 ```
 
 Restart, then trigger authorization (browser opens the WPS login page, use a
