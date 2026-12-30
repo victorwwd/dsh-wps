@@ -3,7 +3,7 @@
 # manifest field in package.json). Activate with:
 #
 #   # local development (link)
-#   dsh plugin --profile web add link:/Users/zhengjunyao/Documents/DSH /DSH-test/dsh-wps
+#   dsh plugin --profile desktop add link:D:/Github/dsh-plugins/dsh-wps
 - insert:
     - id: wps
       name: dsh-wps

@@ -9,8 +9,8 @@ WPS / 金山文档 (WPS Cloud Docs) integration for DeepSeek Harness (DSH).
 > **DSH 0.4.1-alpha.1** and above; see CHANGELOG for the adaptation notes.
 
 Talk to your **WPS cloud drive** in the DSH conversation: list / search / read / create /
-upload-download cloud documents, and read / write their text / spreadsheet /
-presentation / PDF content. It connects to the **official Kingsoft SkillHub MCP**
+upload-download cloud documents, and read / write their text, spreadsheet, smart-document
+(otl), database, PDF and form content. It connects to the **official Kingsoft SkillHub MCP**
 (`https://mcp-center.wps.cn/skill_hub/mcp`) and registers its tools as `mcp__wps__*`.
 
 - Custom browser authorization (auth-guide + exchange-poll token), no standard OAuth.

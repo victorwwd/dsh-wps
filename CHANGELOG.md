@@ -7,6 +7,12 @@
 
 ## [0.2.0] - 2026-12-30
 
+### 修复
+
+- Windows 下改用 `cmd /c start` 打开授权页；上游的 `rundll32 url.dll,FileProtocolHandler` 在部分机器上会被静默忽略，导致授权超时。
+- 更新系统提示公告中的工具示例（移除实际不存在的 `wps.read_text` / `wpp.read_slide`），并注明工具集以 `wps_test` 为准。
+- 更新 README / package 描述 / cordis patch 注释中的过期信息。
+
 ### 适配
 
 - 适配 **DSH 0.4.1-alpha.1**（个人 fork 维护）：

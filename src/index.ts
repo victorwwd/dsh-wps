@@ -32,8 +32,9 @@ const SECTION_ORDER = 165
 export const WPS_GUIDANCE =
   '本机已安装 dsh-wps 插件（WPS / 金山文档云文档）：通过浏览器授权后，' +
   '金山文档官方 SkillHub MCP 的工具以 mcp__wps__* 形式可用，' +
-  '覆盖云盘管理（列目录/搜索/读取/创建/上传/下载云文档、文件详情与分享）与文档内容操作' +
-  '（文字/表格/演示/PDF 的读写与导出，如 wps.read_text、sheet.get_range_data、wpp.read_slide 等）。' +
+  '覆盖云盘管理（列目录/搜索/读取/创建/上传/下载/分享/评论）与文档内容操作' +
+  '（文字/表格/智能文档/多维表/PDF/表单/知识库等，如 read_file、sheet.get_range_data、otl_insert_content）。' +
+  '实际注册的工具集随账号与授权范围变化，以 wps_test 列出的为准。' +
   '授权流程：wps_oauth_start 触发浏览器授权（打开 WPS 登录页并登录，自动轮询取 token）→ 成功后可调用 mcp__wps__*。' +
   'wps_status 查看连接状态（不回显令牌），wps_test 测试连接并列出工具。' +
   '令牌存 ~/.dsh/dsh-wps.json（权限 0600）。' +
